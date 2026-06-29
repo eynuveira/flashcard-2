@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flash Card - Frequenius</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+
+  .card {
+    width: 320px;
+    height: 200px;
+    perspective: 1000px;
+    cursor: pointer;
+  }
+
+  .inner {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    position: relative;
+  }
+
+  .card.flipped .inner {
+    transform: rotateY(180deg);
+  }
+
+  .face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+  }
+
+  .front {
+    background: #1e293b;
+    color: #fff;
+  }
+
+  .back {
+    background: #ef4444;
+    color: #fff;
+    transform: rotateY(180deg);
+  }
+
+  h2 {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="card" onclick="flipCard(this)">
+  <div class="inner">
+    <div class="face front">
+      <h2>A “Frequenius” tem comprovação científica para curar doenças?</h2>
+    </div>
+    <div class="face back">
+      <h2>
+        Não. Não há evidências científicas confiáveis de que “frequências”
+        curem doenças. Essas alegações não passam por testes clínicos rigorosos
+        e não são reconhecidas pela medicina baseada em evidências.
+      </h2>
+    </div>
+  </div>
+</div>
+
+<script>
+  function flipCard(card) {
+    card.classList.toggle("flipped");
+  }
+</script>
+
+<div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:center; padding:30px;">
+
+  <!-- Flashcard 1 -->
+  <div class="card" onclick="flipCard(this)">
+    <div class="inner">
+      <div class="face front">
+        <h2>A "Frequenius" tem comprovação científica para curar doenças?</h2>
+      </div>
+      <div class="face back">
+        <h2>Não. Não há evidências científicas confiáveis de que "frequências" curem doenças.</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Flashcard 2 -->
+  <div class="card" onclick="flipCard(this)">
+    <div class="inner">
+      <div class="face front">
+        <h2>O que é medicina baseada em evidências?</h2>
+      </div>
+      <div class="face back">
+        <h2>É a prática que utiliza pesquisas científicas de qualidade para orientar diagnósticos e tratamentos.</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Flashcard 3 -->
+  <div class="card" onclick="flipCard(this)">
+    <div class="inner">
+      <div class="face front">
+        <h2>O que é um ensaio clínico?</h2>
+      </div>
+      <div class="face back">
+        <h2>É um estudo realizado para avaliar a segurança e a eficácia de um tratamento em pessoas.</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Flashcard 4 -->
+  <div class="card" onclick="flipCard(this)">
+    <div class="inner">
+      <div class="face front">
+        <h2>Um depoimento de um paciente comprova que um tratamento funciona?</h2>
+      </div>
+      <div class="face back">
+        <h2>Não. Relatos individuais não substituem estudos científicos controlados.</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Flashcard 5 -->
+  <div class="card" onclick="flipCard(this)">
+    <div class="inner">
+      <div class="face front">
+        <h2>Por que tratamentos precisam ser testados?</h2>
+      </div>
+      <div class="face back">
+        <h2>Para verificar se realmente funcionam e se são seguros para os pacientes.</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Flashcard 6 -->
+  <div class="card" onclick="flipCard(this)">
+    <div class="inner">
+      <div class="face front">
+        <h2>O que significa placebo?</h2>
+      </div>
+      <div class="face back">
+        <h2>É uma substância ou procedimento sem efeito terapêutico específico, usado para comparação em pesquisas.</h2>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function flipCard(card){
+    card.classList.toggle("flipped");
+}
+</script>
+
+</body>
+</html>
